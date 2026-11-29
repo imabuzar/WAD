@@ -1,0 +1,26 @@
+.main {
+  max-width: var(--deskop-max-width);
+  margin: auto;
+  padding: 0 1rem;
+  padding-top: 3rem;
+  padding-bottom: 8rem;
+}
+
+.main h1 {
+  margin-top: 1.2rem;
+  margin-bottom: 1.2rem;
+  font-size: 1.6rem;
+  text-align: center;
+
+  @media only screen and (min-width: 1000px) {
+    font-size: 3rem;
+  }
+}
+
+.main img {
+  width: 100%;
+}
+
+.space {
+  height: 400px;
+}

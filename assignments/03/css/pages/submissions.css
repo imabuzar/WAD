@@ -1,0 +1,86 @@
+.main {
+  max-width: var(--deskop-max-width);
+  margin: auto;
+  padding: 0 1rem;
+  padding-top: 3rem;
+  padding-bottom: 8rem;
+}
+
+.main .header {
+}
+
+.main .header > span {
+  color: #666;
+}
+
+.main .header h1 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.6rem;
+
+  @media only screen and (min-width: 1000px) {
+    font-size: 2rem;
+  }
+}
+
+.main .header .info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.functions {
+  margin: 2rem 0;
+}
+
+.functions form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  @media only screen and (min-width: 1000px) {
+    flex-direction: row;
+  }
+}
+
+.form-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+form input,
+select {
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+  padding: 0.4rem;
+  width: 300px;
+}
+
+#data-container p {
+  text-align: center;
+  margin: 1rem 0;
+  opacity: 0.8;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+table thead tr {
+  background-color: #198eae;
+  color: #ffffff;
+  text-align: left;
+}
+
+table th,
+table td {
+  padding: 12px 16px;
+}
+
+table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+}

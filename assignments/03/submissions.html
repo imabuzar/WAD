@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submissions</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/submissions.css">
+  </head>
+  <body>
+    <div id="header-placeholder"></div>
+
+    <main class="main">
+      <div class="header">
+        <span>Submissions</span>
+        <h1>Software Engineering Internship (2026)</h1>
+        <div class="info">
+          <p><span id="total-submissions">38</span> Total submissions</p>
+        </div>
+      </div>
+
+      <div class="functions">
+        <form action="">
+          <div class="form-item">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Filter applicants by name">
+          </div>
+          <div class="form-item">
+            <label for="sort-by">Sort by</label>
+            <select name="sort-by" id="sort-by">
+              <option value="default">Default</option>
+              <option value="date">Submission Date</option>
+              <option value="name">Name</option>
+            </select>
+          </div>
+        </form>
+      </div>
+
+      <div id="data-container"></div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/components.js"></script>
+    <script src="js/pages/submissions.js"></script>
+  </body>
+</html>
