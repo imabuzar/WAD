@@ -1,0 +1,75 @@
+.main {
+  max-width: var(--deskop-max-width);
+  margin: auto;
+  padding: 0 1rem;
+  padding-top: 3rem;
+  padding-bottom: 8rem;
+}
+
+.main .header h1 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.6rem;
+
+  @media only screen and (min-width: 1000px) {
+    font-size: 2rem;
+  }
+}
+
+.main .header > p {
+  color: #666;
+}
+
+form {
+  max-width: 512px;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+form .item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+form .item label {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+form .item input {
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+}
+
+form button {
+  background-color: var(--color-primary);
+  color: #fff;
+  border: none;
+  text-decoration: none;
+  text-align: center;
+  padding: 0.7rem 0.8rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease-out;
+
+  &:hover {
+    background-color: var(--color-primary-2);
+  }
+}
+
+.response-text {
+  text-align: center;
+  color: green;
+}
+
+.invalid {
+  color: #ff4a6a;
+}
